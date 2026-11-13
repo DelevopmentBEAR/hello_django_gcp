@@ -1,2 +1,8 @@
-runtime: python314
-entrypoint: gunicorn -b :$PORT hello_project.wsgi
+runtime: python311
+entrypoint: gunicorn --chdir wishlist -b :$PORT wishlist.wsgi
+
+env_variables:
+  TRAVELER_PW: '#5959dogMAN'
+
+automatic_scaling:
+  max_instances: 2

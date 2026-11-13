@@ -17,3 +17,10 @@
 __pycache__/
 # Ignored by the build system
 /setup.cfg
+
+cloud-sql-proxy
+db.sqlite3
+media/user_images
+venv
+.ided
+.vscode
